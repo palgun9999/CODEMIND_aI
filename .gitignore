@@ -1,0 +1,26 @@
+# Environment & Secrets (NEVER commit real API keys!)
+.env
+*.env.local
+
+# Python Virtual Environment & Caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Uploaded projects & Vector DB runtime data
+data/uploaded_projects/*
+!data/uploaded_projects/.gitkeep
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+screenshots_tmp/
